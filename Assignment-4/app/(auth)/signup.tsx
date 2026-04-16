@@ -55,8 +55,12 @@ export default function SignUp() {
         <Text style={styles.buttonText}>Sign Up</Text>
       </TouchableOpacity>
 
-      <Link href="/login" style={styles.link}>
-        <Text>Already have an account? Sign In</Text>
+      <Link href="/(auth)/login" asChild>
+        <TouchableOpacity style={styles.secondaryButton}>
+          <Text style={styles.secondaryButtonText}>
+            Already have an account? Sign In
+          </Text>
+        </TouchableOpacity>
       </Link>
     </ScrollView>
   );
@@ -69,5 +73,7 @@ const styles = StyleSheet.create({
   button: { backgroundColor: '#28a745', padding: 15, borderRadius: 8, marginTop: 25, alignItems: 'center' },
   buttonText: { color: '#fff', fontWeight: 'bold' },
   error: { color: 'red', fontSize: 12, marginTop: 5 },
-  link: { marginTop: 20, textAlign: 'center' }
+  link: { marginTop: 20, textAlign: 'center', color: '#007AFF'},
+  secondaryButton: { marginTop: 20, alignItems: 'center', padding: 10 },
+  secondaryButtonText: { color: '#007AFF',fontWeight: '600' },
 });
